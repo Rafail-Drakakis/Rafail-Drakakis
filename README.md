@@ -1,110 +1,97 @@
 <div align="center">
 
-# Hi, I'm Rafail Drakakis 👋
+# Rafail Drakakis
 
-### 🎓 Computer Science Student | 💻 Software Developer | 🧑‍🏫 Programming Instructor
+**Junior SAP Developer @ PwC Greece** · Athens, Greece
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-0d9488?style=for-the-badge&logo=astro&logoColor=white)](https://rafail-drakakis.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rafail-drakakis-07926b19b/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rafaildrakakis123@gmail.com)
+[![CV](https://img.shields.io/badge/CV-PDF-111111?style=for-the-badge)](https://rafail-drakakis.github.io/CV.pdf)
 
 </div>
 
 ---
 
-## 🎓 About Me
+## Education
 
-I'm a Computer Science student at the **University of Crete** (2022–2026) and a **Software Developer** at the **Foundation for Research and Technology** (Signal Processing Laboratory) since April 2024. I'm passionate about creating efficient software solutions, teaching programming, and working on cutting-edge geospatial and machine learning applications.
-
-### 🎯 Current Focus
-- 🛰️ Building satellite data pipelines and geospatial automation tools
-- 🤖 Developing ML-powered disaster prediction systems
-- 👨‍🏫 Teaching Python and algorithmic thinking to young developers
+**University of Crete, Department of Computer Science** — Heraklion, Crete  
+BSc in Computer Science · October 2022 – August 2026
 
 ---
 
-## 🔬 Professional Experience
+## Experience
 
-### 💼 Software Developer @ FORTH-SPL
-**April 2024 – September 2026**
-- Built **end-to-end satellite data pipelines** and **geospatial automation tools**
-- Developed multithreaded dataset builder for **MEDIC/ECCV corpora**
-- Created **EfficientNet-powered Flask service** for real-time disaster prediction and change mapping
-- Automated **Sentinel-2 retrieval workflows** for analyst-ready deliverables
+### Junior SAP Developer — PwC Greece
+**December 2026 – Present** · Athens, Greece
 
-### 👨‍🏫 Python Programming Instructor @ Algorithmics Greece
-**November 2024 – June 2026**
-- Taught **Python** to student groups (ages 12–16)
-- Emphasized **algorithmic thinking** through hands-on projects
-- Developed custom curriculum and interactive learning materials
+### Software Engineering Intern — YIOTIS S.A.
+**August 2026 – October 2026** · Athens, Greece
+- Built an end-to-end ML pipeline for Euronext milling-wheat settlement forecasting with point-in-time features, data-quality gates, and leakage-safe evaluation across Ridge, XGBoost, and sequence models.
+- Delivered a competitive-intelligence platform: searchable market-study database (FastAPI + SQLite), document-grounded chatbot with hybrid retrieval and a local LLM, plus Playwright scrapers for supermarket prices with Excel export.
 
-### 🎓 Teaching Assistant @ University of Crete
-**October 2023 – June 2024**
-- Supported **CS108, CS109, CS208, and CS209** courses
-- Managed course materials, platforms, and student communications
-- Provided detailed feedback on assignments and projects
+### Software Developer — FORTH-SPL
+**April 2024 – September 2026** · Heraklion, Crete
+- Built a disaster-imagery dataset pipeline (earthquake, flood, wildfire) from MEDIC/ECCV and web sources, with multithreaded downloads and image integrity checks for train/val splits.
+- Shipped a Flask app with EfficientNet-B0 for photo-based disaster classification and map-driven Sentinel-2 before/after change detection.
+- Automated Sentinel Hub retrieval with OAuth, tiled downloads, response caching (SQLite/PostgreSQL), and Docker Compose for analyst workflows.
 
-### 📚 Python Tutor (Private)
-**June 2024 – August 2024**
-- Delivered personalized Python lessons to students (ages 13–15)
-- Introduced programming fundamentals through practical exercises
+### Python Programming Instructor — Algorithmics Greece
+**November 2024 – June 2026** · Remote
+- Taught Python to student groups (ages 12–16), focusing on algorithmic thinking and problem-solving.
+- Supported hands-on programming projects while adapting content to diverse learning styles and paces.
 
----
-
-## 💻 Technical Skills
-
-### Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Shell](https://img.shields.io/badge/Shell_Script-121011?style=for-the-badge&logo=gnu-bash&logoColor=white)
-![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=for-the-badge&logo=latex&logoColor=white)
-
-### Frameworks & Tools
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![PyQt5](https://img.shields.io/badge/PyQt5-41CD52?style=for-the-badge&logo=qt&logoColor=white)
-
-### Areas of Expertise
-🖼️ **Image Processing** | 🤖 **Machine Learning** | 🛰️ **Geospatial Analysis** | ⚙️ **Automation** | 📊 **Sentiment Analysis** | 🌐 **Web Development**
+### Teaching Assistant — University of Crete, Computer Science Department
+**October 2023 – June 2024** · Heraklion, Greece
+- Supported instruction for CS108, CS109, CS208, and CS209 (English I–IV).
+- Managed course materials and platforms, and provided feedback on student assignments.
 
 ---
 
-## 📂 Featured Projects
+## Volunteering
 
-### 🎯 [Reviews-classifier](https://github.com/Rafail-Drakakis/Reviews-classifier)
-Sentiment analysis toolkit with comprehensive TeX-based report. Implements multiple ML algorithms for text classification and sentiment detection.
-
-### 🎪 [Event-management-system](https://github.com/Rafail-Drakakis/Event-management-system)
-Full-stack booking platform built with Python & Flask. Features user authentication, event creation, and booking management with a modern UI.
-
-### ⚙️ [Alpha-compiler](https://github.com/Rafail-Drakakis/Alpha-compiler)
-Educational compiler in C featuring complete lexer, parser, and code generation pipeline. Demonstrates compiler design principles and implementation.
-
-### 🛠️ [Useful-scripts](https://github.com/Rafail-Drakakis/Useful-scripts)
-Collection of shell scripts for system setup, automation, and validation. Streamlines development environment configuration.
-
-### 📥 [Media-downloader](https://github.com/Rafail-Drakakis/Media-downloader)
-GUI application for batch multimedia downloads using yt_dlp & PyQt5. Features progress tracking and format selection.
+### Main Organizer — Career Fair, University of Crete
+**December 2024** · Heraklion, Greece
+- Led the organization of the Computer Science Career Fair at Voutes Campus, coordinating a team of twenty students in collaboration with the UoC Career and Liaison Office.
 
 ---
 
-## 📫 Get in Touch
+## Projects
 
-<div align="center">
+### [PyLearn](https://pylearn.gr/)
+Multi-tenant Python learning SaaS for schools: per-school PostgreSQL schema isolation, role-based portals, curriculum authoring, Docker-sandboxed grading, React/TypeScript + FastAPI, and Stripe billing.
 
-📧 **Email:** rafaildrakakis123@gmail.com
+### [PanEdu](https://panedu.gr/)
+Multi-tenant tutoring-center SaaS: scheduling, attendance, grades, materials, finance, Stripe subscriptions; React/TypeScript with FastAPI and a Cloudflare Workers/D1 API path.
 
-🔗 **LinkedIn:** [linkedin.com/in/rafail-drakakis-07926b19b/](https://www.linkedin.com/in/rafail-drakakis-07926b19b/)
+### [Reviews Classifier](https://github.com/Rafail-Drakakis/Reviews-classifier)
+Classical ML and PyTorch models for IMDb review sentiment classification, with a LaTeX experiment report.
 
-</div>
+### [Alpha Compiler](https://github.com/Rafail-Drakakis/Alpha-compiler)
+Educational compiler in C with a complete lexer, parser, and code generation pipeline.
 
 ---
 
-<div align="center">
+## Honours and awards
 
-**⭐ Feel free to explore my repositories and reach out for collaborations! ⭐**
+- **DEPROFOIT Distinction — University of Crete** (2025) — Praise for teaching assistantship (CS108–CS209).
+- **F.O.R.T.H. Undergraduate student scholarship** (July 2025 – September 2026) — Merit award for SPL research contribution.
 
-</div>
+---
+
+## Skills
+
+**Programming:** Python, C, C++, Java, SQL, JavaScript/TypeScript  
+**Frameworks & libraries:** FastAPI, Flask, React, pandas, scikit-learn, XGBoost, PyTorch, OpenCV  
+**Databases & tools:** PostgreSQL, SQLite, Redis, Docker, Git, SAP, Stripe, Playwright, LaTeX  
+
+**Languages:** Greek & Armenian (native) · English (professional working proficiency)  
+**Interests:** Basketball, chess, hiking
+
+---
+
+## Links
+
+- **Portfolio:** https://rafail-drakakis.github.io/
+- **CV:** https://rafail-drakakis.github.io/CV.pdf
+- **LinkedIn:** https://www.linkedin.com/in/rafail-drakakis-07926b19b/
