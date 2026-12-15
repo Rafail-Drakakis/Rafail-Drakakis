@@ -4,10 +4,9 @@
 
 **Junior SAP Developer @ PwC Greece** · Athens, Greece
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-0d9488?style=for-the-badge&logo=astro&logoColor=white)](https://rafail-drakakis.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rafail-drakakis-07926b19b/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rafaildrakakis123@gmail.com)
-[![CV](https://img.shields.io/badge/CV-PDF-111111?style=for-the-badge)](https://rafail-drakakis.github.io/CV.pdf)
+[![CV](https://img.shields.io/badge/CV-PDF-111111?style=for-the-badge)](https://github.com/Rafail-Drakakis/Rafail-Drakakis/blob/main/CV.pdf)
 
 </div>
 
@@ -92,6 +91,6 @@ Educational compiler in C with a complete lexer, parser, and code generation pip
 
 ## Links
 
-- **Portfolio:** https://rafail-drakakis.github.io/
-- **CV:** https://rafail-drakakis.github.io/CV.pdf
+- **GitHub:** https://github.com/Rafail-Drakakis
+- **CV:** https://github.com/Rafail-Drakakis/Rafail-Drakakis/blob/main/CV.pdf
 - **LinkedIn:** https://www.linkedin.com/in/rafail-drakakis-07926b19b/
